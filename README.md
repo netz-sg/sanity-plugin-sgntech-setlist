@@ -31,7 +31,8 @@
 npm install sanity-plugin-sgntech-setlist
 ```
 
-Requires Sanity Studio v5 or v6 and React 18 or 19. No runtime dependencies.
+Requires Sanity Studio 6.27 or newer, or Studio 7, React 19.2.2 and Node.js 22.12 or newer. For
+Studio v5 or v6 releases before 6.27, install version 1.x. No runtime dependencies.
 
 📦 On npm: [sanity-plugin-sgntech-setlist](https://www.npmjs.com/package/sanity-plugin-sgntech-setlist)
 
